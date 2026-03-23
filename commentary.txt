@@ -1,0 +1,25 @@
+COGS VARIANCE COMMENTARY — Q1 FY2025
+============================================================
+
+AI-GENERATED COMMENTARY (Claude API)
+------------------------------------------------------------
+Total COGS for Q1 FY2025 came in at ₹884.35 Lakhs, representing an adverse variance of ₹56.35 Lakhs (+6.8%) against the budget of ₹828.00 Lakhs. On a year-on-year basis, COGS increased by ₹78.35 Lakhs (+9.7%) versus the prior quarter actuals of ₹806.00 Lakhs. The overrun reflects broad-based cost pressure across the supply chain and warrants immediate management attention ahead of Q2 planning.
+
+The three primary drivers of the adverse variance are Raw Materials (₹32.4L, +6.7%), Packaging & Logistics (₹12.3L, +20.5%), and Manufacturing Overhead (₹13.75L, +14.5%). Raw material inflation is the single largest contributor in absolute terms, likely driven by input commodity price escalation and/or higher consumption volumes. Packaging & Logistics is the most concerning line on a percentage basis at 20.5% adverse — this likely reflects freight rate increases and last-mile distribution cost pressure. Manufacturing Overhead overshoot of 14.5% suggests underabsorption of fixed costs or unplanned maintenance spend. On a positive note, Direct Labour delivered a favourable variance of ₹4.4L (-3.7%), pointing to improved workforce productivity or lower overtime. Quality Control also came in ₹1.5L below budget (-6.0%).
+
+Management should prioritise a root-cause review of the Packaging & Logistics overrun, given its high adverse percentage and year-on-year trend of +23.0%. Raw material contracts should be reviewed for Q2 to assess hedge coverage. If commodity prices remain elevated, there is a material risk of further COGS pressure of ₹40-60L in the next quarter, which may necessitate a pricing review or SKU rationalisation to protect gross margins.
+
+Cost Category                    Budget     Actual   Var (₹L)   Var %
+--------------------------------------------------------------------
+Raw Materials                   480.00    512.40     32.40   6.7% ▲
+Direct Labour                   120.00    115.60     -4.40  -3.7% ▼
+Manufacturing Overhead           95.00    108.75     13.75  14.5% ▲
+Packaging & Logistics            60.00     72.30     12.30  20.5% ▲
+Quality Control                  25.00     23.50     -1.50  -6.0% ▼
+Depreciation                     30.00     30.00      0.00   0.0%
+Other COGS                       18.00     21.80      3.80  21.1% ▲
+--------------------------------------------------------------------
+
+TOTAL COGS                      828.00    884.35     56.35   6.8%
+
+▲ = Adverse (Actual > Budget)   ▼ = Favourable
